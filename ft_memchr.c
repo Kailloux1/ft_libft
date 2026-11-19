@@ -9,4 +9,9 @@
 /*   Updated: 2026/11/11 15:23:46 by ktrotoui         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+#include "libft.h"
 
+void	*ft_memchr(const void *s, int c, size_t n)
+{
+
+}

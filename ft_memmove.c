@@ -10,8 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
-#include <stdio.h>
-#include <string.h>
+
 /*
 memmove() copie n octets depuis la zone mémoire src vers la zone mémoire dest. 
 Les deux zones peuvent se chevaucher : la copie s'effectue comme si src était 
@@ -33,7 +32,7 @@ void *ft_memmove(void *s1, const void *s2, size_t n)
     while (i > 0)
     {
       i--;
-      dest[i - n] = src[i - n];
+      dest[i] = src[i];
     }
   }
   else if (dest < src)
@@ -41,53 +40,35 @@ void *ft_memmove(void *s1, const void *s2, size_t n)
   return (s1);
 }
 
-int main()
+/*#include <stdio.h>
+#include <string.h>
+
+int main(void)
 {
-	int	i;
-	char	tab_source1[] = "Hello";
-	char	tab_dest1[5];
+    char str1[] = "Hello World!";
+    char str2[] = "Hello World!";
+    char str3[] = "Hello World!";
 
-	i = 0;
-	int	tab_source2[8] = {1, 3, 9, 12, 24};
-	int	tab_dest2[5];
+    printf("Avant :\n");
+    printf("str1 : %s\n", str1);
+    printf("str2 : %s\n", str2);
 
-	ft_memmove(tab_source1 + 2, tab_source1, 5);
-	printf("%s\n", tab_source1);
+    // Test 1 : chevauchement vers la droite
+    ft_memmove(str1 + 2, str1, 5);
 
-	i = 0;
-	ft_memmove(tab_dest1, tab_source1, 5 * sizeof(char));
-	while (i < 5)
-	{
-		printf("%c", tab_dest1[i]);
-		i++;
-	}
-	printf("\n");
+    // Test 2 : même test avec memmove original
+    memmove(str2 + 2, str2, 5);
 
-	i = 0;
-	ft_memmove(tab_source2 + 1, tab_source2, 5 * sizeof(int));
-   while (i < 5)
-  {
-		printf("%d", tab_dest2[i]);
-		i++;
-	}
+    printf("\nApres memmove :\n");
+    printf("ft_memmove : %s\n", str1);
+    printf("memmove    : %s\n", str2);
 
-	printf("\ntests avec library <string.h>\n");
-	i = 0;
-	memmove(tab_dest1, tab_source1, 5 * sizeof(char));
-	while (i < 5)
-	{
-		printf("%c", tab_dest1[i]);
-		i++;
-	}
-	printf("\n");
+    // Test 3 : chevauchement vers la gauche
+    ft_memmove(str3, str3 + 2, 5);
 
-	i = 0;
-	memmove(tab_source2 + 1, tab_source2, 5 * sizeof(int));
-	while (i < 5)
-	{
-		printf("%d", tab_dest2[i]);
-		i++;
-	}
-	printf("\n");
-	return (0);
-}
+    printf("\nChevauchement vers la gauche :\n");
+    printf("ft_memmove : %s\n", str3);
+
+    return (0);
+}*/
+

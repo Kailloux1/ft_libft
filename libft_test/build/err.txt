@@ -1,0 +1,3 @@
+/usr/bin/ld.bfd: build/libft.a(ft_memmove.o): in function `main':
+/home/ktrotoui/Documents/Cc/Libfttest/libft_test/../ft_memmove.c:45: multiple definition of `main'; /tmp/cc3eRhl8.o:/home/ktrotoui/Documents/Cc/Libfttest/libft_test/tests/test_ft_memmove.c:19: first defined here
+collect2: error: ld returned 1 exit status
