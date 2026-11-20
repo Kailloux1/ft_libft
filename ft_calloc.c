@@ -12,10 +12,34 @@
 #include "libft.h"
 #include <stdint.h>
 #include <stdlib.h>
+#
 
 /*
 Allocates (with malloc(3)) space for an array of 'nelem' elements of
 'elsize' bytes each, and sets all of its bytes to zero.
 Returns NULL if the allocation fails or if nelem * elsize overflows.
 */
-void	*ft_calloc(size_t nelem, size_t elsize)
+void	*ft_calloc(size_t elemcount, size_t elemsize)
+{
+  char * str;
+  int i;
+
+  if(elemsize && elemcount > SIZE_MAX / elemsize)
+    return (NULL);
+  str = malloc(elemcount * elemsize);
+  if (!str)
+    return (NULL);
+  i = 0;
+  while (i < elemsize * elemcount)
+  {
+    str[i] = 0;
+    i++;
+  }
+  return (str);
+}
+
+int main()
+{
+
+  return 0;
+}
