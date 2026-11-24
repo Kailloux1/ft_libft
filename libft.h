@@ -6,7 +6,7 @@
 /*   By: ktrotoui <ktrotoui@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 15:38:37 by ktrotoui          #+#    #+#             */
-/*   Updated: 2026/11/19 15:35:34 by ktrotoui         ###   ########.fr       */
+/*   Updated: 2026/11/22 14:18:37 by ktrotoui         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,8 @@
 #include <unistd.h>
 #include <stdlib.h>
 #include <string.h>
+#include <stddef.h>
+#include <stdio.h>
 
 // Partie 1 : Libsc functions //
 
@@ -26,7 +28,7 @@ size_t ft_strlen(const char * str);
 void	*ft_memset(void *s, int c, size_t n);
 void  ft_bzero(void *s, size_t n);
 void *ft_memcpy(void *dest, const void *src, size_t n);
-void *ft_memmove(size_t n; void *dest, const void *src, size_t n);
+void *ft_memmove(void *s1, const void *s2, size_t n);
 size_t  ft_strlcpy(char *dst, const char *src, size_t size);
 size_t  ft_strlcat(char *dst, const char *src, size_t size);
 int ft_toupper(int c);
@@ -40,3 +42,9 @@ char	*ft_strnstr(const char *big, const char *little, size_t len);
 int ft_atoi(const char *nptr);
 void	*ft_calloc(size_t elemcount, size_t elemsize);
 char	*ft_strdup(const char *s);
+
+// Partie 2 : Additional functions //
+
+char  *ft_substr(char const *s, unsigned int start, size_t len);
+char  *ft_strjoin(char const *s1, char const *s2);
+

@@ -11,8 +11,6 @@
 /* ************************************************************************** */
 #include "libft.h"
 #include <stdint.h>
-#include <stdlib.h>
-#
 
 /*
 Allocates (with malloc(3)) space for an array of 'nelem' elements of
@@ -22,7 +20,7 @@ Returns NULL if the allocation fails or if nelem * elsize overflows.
 void	*ft_calloc(size_t elemcount, size_t elemsize)
 {
   char * str;
-  int i;
+  size_t i;
 
   if(elemsize && elemcount > SIZE_MAX / elemsize)
     return (NULL);
@@ -38,8 +36,3 @@ void	*ft_calloc(size_t elemcount, size_t elemsize)
   return (str);
 }
 
-int main()
-{
-
-  return 0;
-}
