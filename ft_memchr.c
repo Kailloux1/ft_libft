@@ -19,18 +19,18 @@ Returns a pointer to the matching byte, or NULL if it is not found.
 
 void	*ft_memchr(const void *s, int c, size_t n)
 {
-  const unsigned char *str;
-  unsigned char cible;
-  size_t i;
+	const unsigned char	*str;
+	unsigned char		cible;
+	size_t				i;
 
-  str = s;
-  cible = c;
-  i = 0;
-  while (i < n)
-  {
-    if (str[i] == cible)
-      return ((void *)str + i);
-    i++;
-  }
-  return (NULL);
+	str = s;
+	cible = c;
+	i = 0;
+	while (i < n)
+	{
+		if (str[i] == cible)
+			return ((void *)str + i);
+		i++;
+	}
+	return (NULL);
 }

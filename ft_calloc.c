@@ -19,20 +19,19 @@ Returns NULL if the allocation fails or if nelem * elsize overflows.
 */
 void	*ft_calloc(size_t elemcount, size_t elemsize)
 {
-  char * str;
-  size_t i;
+	char	*str;
+	size_t	i;
 
-  if(elemsize && elemcount > SIZE_MAX / elemsize)
-    return (NULL);
-  str = malloc(elemcount * elemsize);
-  if (!str)
-    return (NULL);
-  i = 0;
-  while (i < elemsize * elemcount)
-  {
-    str[i] = 0;
-    i++;
-  }
-  return (str);
+	if (elemsize && elemcount > SIZE_MAX / elemsize)
+		return (NULL);
+	str = malloc(elemcount * elemsize);
+	if (!str)
+		return (NULL);
+	i = 0;
+	while (i < elemsize * elemcount)
+	{
+		str[i] = 0;
+		i++;
+	}
+	return (str);
 }
-

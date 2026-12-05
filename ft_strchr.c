@@ -11,22 +11,20 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-char *ft_strchr(const char *s, int c)
+char	*ft_strchr(const char *s, int c)
 {
-  char *str;
-  char cible;
-  size_t len;
-  size_t i;
+	char	*str;
+	char	cible;
+	int		i;
 
-  i = 0;
-  len = ft_strlen(s);
-  str = (char *)s;
-  cible = c;
-  while (i <= len)
-  {
-    if(str[i] == cible)
-      return (&str[i]);
-    i++;
-  }
-  return (NULL);
+	i = 0;
+	str = (char *)s;
+	cible = c;
+	while (i <= (int)ft_strlen(s))
+	{
+		if (str[i] == cible)
+			return (str + i);
+		i++;
+	}
+	return (NULL);
 }

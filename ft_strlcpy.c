@@ -11,33 +11,33 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-size_t  ft_strlcpy(char *dst, const char *src, size_t size)
+size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {
-  size_t i;
+	size_t	i;
 
-  i = 0;
-  if (size > 0)
-  {
-    while (i < size - 1 && src[i])
-    {
-      dst[i] = src[i];
-      i++;
-    }
-    dst[i] = '\0';
-  }
-  return (ft_strlen(src));
+	i = 0;
+	if (size > 0)
+	{
+		while (i < size - 1 && src[i])
+		{
+			dst[i] = src[i];
+			i++;
+		}
+		dst[i] = '\0';
+	}
+	return (ft_strlen(src));
 }
 
 /*#include <stdio.h>
 #include <string.h>
 
-int main() {
+int	main(void) {
 
-    char buffer[8];
-    size_t needed = ft_strlcpy( buffer, "MatthieuLeplusBeau", sizeof buffer );
+	char buffer[8];
+	size_t needed = ft_strlcpy( buffer, "MatthieuLeplusBeau", sizeof buffer );
 
-    printf( "%s\n", buffer );
-    printf( "taille source : %zu\n", needed );
+	printf( "%s\n", buffer );
+	printf( "taille source : %zu\n", needed );
 
-    return 0;
+	return (0);
 }*/

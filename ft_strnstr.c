@@ -20,24 +20,24 @@ of the match, or NULL if 'little' is not found.
 */
 char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
-  size_t i;
-  size_t j;
+	size_t	i;
+	size_t	j;
 
-  i = 0;
-  j = 0;
-  if (!little[j])
-  return ((char *)big);
-  while(i < len && big[i])
-  {
-    while (i + j < len && little[j] && big[i +j] == little[j])
-      j++;
-    if (!little[j])
-      return ((char *)big + i);
-    else
-      j = 0;
-    i++;
-  }
-  return (NULL);
+	i = 0;
+	j = 0;
+	if (!little[j])
+		return ((char *)big);
+	while (i < len && big[i])
+	{
+		while (i + j < len && little[j] && big[i + j] == little[j])
+			j++;
+		if (!little[j])
+			return ((char *)big + i);
+		else
+			j = 0;
+		i++;
+	}
+	return (NULL);
 }
 
 /* A REVOIR ON A PAS COMPRIS JE CROIS */
